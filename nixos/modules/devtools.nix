@@ -9,5 +9,7 @@
         clang-tools
         glibc.dev
         bear
+        cargo
+        rustc
     ];
 }
