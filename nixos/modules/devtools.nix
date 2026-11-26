@@ -11,5 +11,6 @@
         bear
         cargo
         rustc
+        bacon
     ];
 }
