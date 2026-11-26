@@ -12,7 +12,8 @@
         cargo
         rustc
         bacon
-	rust-analyzer
-	rustfmt
+        rust-analyzer
+        rustfmt
+        clippy
     ];
 }
