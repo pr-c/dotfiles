@@ -12,5 +12,6 @@
         cargo
         rustc
         bacon
+	rust-analyzer
     ];
 }
