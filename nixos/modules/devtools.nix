@@ -13,5 +13,6 @@
         rustc
         bacon
 	rust-analyzer
+	rustfmt
     ];
 }
