@@ -20,9 +20,6 @@ map("v", "<leader>P", "\"+p")
 
 map("n", "Q", "<nop>")
 
-map("n", "<C-u>", "<C-u>zz")
-map("n", "<C-d>", "<C-d>zz")
-
 map("n", "<leader>gs", vim.cmd.Git);
 map("n", "<leader>u", vim.cmd.UndotreeToggle)
 
