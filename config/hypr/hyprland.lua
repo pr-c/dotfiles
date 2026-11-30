@@ -59,6 +59,11 @@ hl.animation({ enabled = true, leaf = "workspaces", speed = 1.94, bezier = "almo
 hl.animation({ enabled = true, leaf = "workspacesIn", speed = 1.21, bezier = "almostLinear", style = "fade" })
 hl.animation({ enabled = true, leaf = "workspacesOut", speed = 1.94, bezier = "almostLinear", style = "fade" })
 
+hl.config({
+    input = {
+        kb_options = "caps:none",
+    },
+})
 
 local mainMod = "SUPER";
 
