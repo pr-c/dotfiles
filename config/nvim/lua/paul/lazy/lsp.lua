@@ -3,7 +3,8 @@ return {
     dependencies = {
         "skywind3000/asyncrun.vim",
         "latex-lsp/texlab",
-        "lervag/vimtex"
+        "lervag/vimtex",
+        "hudson-trading/slang-server.nvim"
     },
 
 
@@ -28,6 +29,11 @@ return {
         })
 
         vim.lsp.config('pyright', {
+            capabilities = capabilities,
+        })
+
+
+        vim.lsp.config('slang_server', {
             capabilities = capabilities,
         })
 
@@ -65,6 +71,7 @@ return {
         vim.lsp.enable("wgsl_analyzer")
         vim.lsp.enable("texlab")
         vim.lsp.enable("pyright")
+        vim.lsp.enable("slang_server")
 
         vim.api.nvim_create_autocmd('LspAttach', {
             callback = function(e)
