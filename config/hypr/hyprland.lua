@@ -222,3 +222,10 @@ hl.window_rule({
     },
     workspace = "special:Output silent",
 })
+
+hl.window_rule({
+    confine_pointer = true,
+    match = {
+        class = "cs2",
+    },
+})
